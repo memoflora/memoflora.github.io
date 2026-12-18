@@ -10,6 +10,7 @@ title = "Some of my favorite albums"
 {{< spotify-cover 73ZRKdD3Ds43IjHrhKgucY >}}
 {{< spotify-cover 5JJ779nrbHx0KB2lBrMMa4 >}}
 {{< spotify-cover 53eHm1f3sFiSzWMaKOl98Z >}}
+{{< spotify-cover 7ytfpjPa2bnnlMiwvAJPho >}}
 {{< spotify-cover 5lEphbceIgaK1XxWeSrC9E >}}
 {{< spotify-cover 6YUCc2RiXcEKS9ibuZxjt0 >}}
 {{< spotify-cover 3i8QvhKyRoIQmkyACiHsye >}}
@@ -24,7 +25,6 @@ title = "Some of my favorite albums"
 {{< spotify-cover 3KJxMjUnBZu3jLeQTIe6aQ >}}
 {{< spotify-cover 5omZBDcrKx6gipquZKdkwa >}}
 {{< discogs-cover "https://www.discogs.com/release/13785200-Tatsuro-Yamashita-Spacy" >}}
-{{< spotify-cover 5lS0BsCqEGtkCeU9Hyfz68 >}}
 {{< spotify-cover 22DH3kdbdLrelnvpkf6VHu >}}
 {{< spotify-cover 1uD1kdwTWH1DZQZqGKz6rY >}}
 {{< /albums >}}
